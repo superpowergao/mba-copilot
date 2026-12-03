@@ -83,3 +83,35 @@ body {
 .loading-dot:nth-child(1) { animation-delay: 0s; }
 .loading-dot:nth-child(2) { animation-delay: 0.2s; }
 .loading-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* Blue line theme: thin blue outlines instead of gray borders, shadows and
+   solid fills. Kept in this one file so the page code stays as the course
+   ships it. Delete this section to go back to the original look. */
+.border-slate-200 { border-color: theme('colors.columbia.200'); }
+.border-slate-300 { border-color: theme('colors.columbia.300'); }
+.border-slate-400 { border-color: theme('colors.columbia.400'); }
+
+.shadow-sm,
+.hover\:shadow-sm:hover {
+  box-shadow: none;
+}
+
+/* Gray gradient cards (Sources Used) become white cards with a blue line. */
+.bg-gradient-to-r.from-slate-50 {
+  background: #fff;
+}
+
+/* Solid blue buttons and your own chat bubbles become blue outlines. */
+.bg-columbia-600.text-white,
+.bg-columbia-600.text-white .text-white {
+  color: theme('colors.columbia.700');
+}
+
+.bg-columbia-600.text-white {
+  background-color: #fff;
+  border: 1.5px solid theme('colors.columbia.600');
+}
+
+.bg-columbia-600.text-white:not(:disabled):hover {
+  background-color: theme('colors.columbia.50');
+}
